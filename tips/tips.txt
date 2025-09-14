@@ -1,0 +1,10 @@
+Usa contraseñas únicas y largas en cada servicio.
+Activa la autenticación en dos pasos siempre que sea posible.
+No te conectes a redes WiFi públicas sin usar una VPN.
+Mantén tu sistema y aplicaciones siempre actualizados.
+Evita abrir enlaces o adjuntos sospechosos en correos.
+Utiliza un gestor de contraseñas para almacenar tus credenciales.
+Haz copias de seguridad periódicas de tu información importante.
+Revisa los permisos de las aplicaciones en tu móvil.
+Usa bloqueo de pantalla con PIN o biometría en tu celular.
+Desconfía de mensajes que pidan información personal urgentemente.
